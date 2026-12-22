@@ -1,0 +1,17 @@
+.DS_Store
+build/
+dist/
+toolchain/
+.signing/
+*.apk
+*.jks
+*.keystore
+*.pk8
+*.pem
+*.der
+*.log
+homeview-report-*.md
+homeview-selftest-*.md
+.idea/
+.gradle/
+local.properties

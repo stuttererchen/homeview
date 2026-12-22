@@ -1,0 +1,103 @@
+{
+  "title": "HomeView",
+  "views": [
+    {
+      "title": "首页",
+      "path": "home",
+      "icon": "mdi:sofa",
+      "type": "sections",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "card_type": "separator",
+              "name": "照明控制（连接 Home Assistant 后自动同步）",
+              "icon": "mdi:lightbulb-group"
+            },
+            {
+              "card_type": "button",
+              "button_type": "slider",
+              "entity": "light.demo_living_main",
+              "name": "客厅主灯",
+              "icon": "mdi:ceiling-light"
+            },
+            {
+              "card_type": "button",
+              "button_type": "slider",
+              "entity": "light.demo_living_strip",
+              "name": "氛围灯带",
+              "icon": "mdi:led-strip-variant"
+            },
+            {
+              "card_type": "button",
+              "button_type": "switch",
+              "entity": "light.demo_entry_light",
+              "name": "玄关感应灯",
+              "icon": "mdi:coach-lamp"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "card_type": "separator",
+              "name": "环境与安防",
+              "icon": "mdi:thermostat"
+            },
+            {
+              "card_type": "climate",
+              "entity": "climate.demo_living_ac",
+              "name": "客厅空调",
+              "icon": "mdi:air-conditioner"
+            },
+            {
+              "card_type": "cover",
+              "entity": "cover.demo_living_curtain",
+              "name": "客厅窗帘",
+              "icon": "mdi:curtains"
+            },
+            {
+              "card_type": "button",
+              "button_type": "state",
+              "entity": "lock.demo_front_door",
+              "name": "入户智能门锁",
+              "icon": "mdi:shield-lock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "影音",
+      "path": "media",
+      "icon": "mdi:television-play",
+      "type": "sections",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "card_type": "separator",
+              "name": "影音媒体",
+              "icon": "mdi:television-play"
+            },
+            {
+              "card_type": "media-player",
+              "entity": "media_player.demo_living_tv",
+              "name": "客厅电视",
+              "icon": "mdi:television"
+            },
+            {
+              "card_type": "media-player",
+              "entity": "media_player.demo_speaker",
+              "name": "智能音箱",
+              "icon": "mdi:speaker-wireless"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
